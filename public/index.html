@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فال حافظ شب یلدا | هایپر قدمت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+  <canvas id="yalda-3d" aria-hidden="true"></canvas>
+
+  <main class="container">
+    <header class="hero">
+      <div class="brand-box">
+        <img src="./logo.png" alt="لوگوی هایپر قدمت" class="brand-logo" />
+        <div class="brand-name">هایپر قدمت</div>
+      </div>
+
+      <div class="badge">ویژهٔ شب یلدا • دیوان خواجه شمس‌الدین محمد حافظ شیرازی</div>
+      <h1>فال حافظ شب یلدا</h1>
+      <p class="subtitle">در بلندترین شبِ سال چشم‌ها را ببندید، نیت کنید و بر دکمهٔ زیر کلیک کنید تا فال و شعرِ شما گشوده شود.</p>
+
+      <div class="actions">
+        <button id="draw-btn" class="btn btn-primary btn-hero" type="button">
+          <span>نیت کن و کلیک کن</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="fortune-card" class="card hidden" aria-live="polite">
+      <div class="card-header">
+        <h2 id="poem-title" class="poem-title">در حال گشودن دیوان...</h2>
+      </div>
+
+      <div class="divider"><span>❦</span></div>
+
+      <article class="poem-section">
+        <h3 class="section-label">متن شعر</h3>
+        <div id="poem-verses" class="poem-verses"></div>
+      </article>
+
+      <div class="divider"><span>❖</span></div>
+
+      <article class="interpretation-section">
+        <div class="interp-header">
+          <h3 class="section-label">تعبیر و پیام فال شما</h3>
+        </div>
+        <div id="fortune-text" class="fortune-text"></div>
+      </article>
+    </section>
+  </main>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./yalda-3d.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

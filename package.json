@@ -1,0 +1,13 @@
+{
+  "name": "fal-e-hafez",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "1000 Fal-e Hafez (poems and fortune interpretations) with random fortune link",
+  "scripts": {
+    "build-data": "node scripts/build-data.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
